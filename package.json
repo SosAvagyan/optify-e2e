@@ -1,0 +1,27 @@
+{
+  "name": "optify_e2e",
+  "version": "1.0.0",
+  "description": "E2E test framework for the Optifly Flow board (Playwright + Cucumber BDD, Page Object Model).",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:tc01": "cucumber-js --tags @tc01",
+    "test:tc02": "cucumber-js --tags @tc02"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "e2e",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.60.0"
+  }
+}
